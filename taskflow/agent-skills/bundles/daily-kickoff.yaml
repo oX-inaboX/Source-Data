@@ -1,0 +1,47 @@
+name: daily-kickoff
+description: Start-of-day session — sync remote, orient on codebase, load context, review/create task plan.
+frequency: daily
+triggers:
+  - "start my day"
+  - "new session"
+  - "what's the status"
+  - "morning kickoff"
+  - "pick up where I left off"
+  - "what's next"
+
+skills:
+  - name: bundle
+    order: 1
+    purpose: Load the meta-skill protocol for execution.
+
+  - name: state-isolation
+    order: 2
+    purpose: Sync remote, verify branch, clean working tree before any work begins.
+
+  - name: interview-me
+    order: 3
+    purpose: Surface what the user actually wants before any plan, spec, or code exists.
+
+  - name: idea-refine
+    order: 4
+    purpose: Refine vague ideas through structured divergent and convergent thinking.
+
+  - name: ponytail
+    order: 5
+    purpose: Enforce minimal code and YAGNI before any coding decisions are made.
+
+  - name: repo-structure
+    order: 6
+    purpose: Audit/refresh REPO_MAP.md, orient on codebase structure and recent changes.
+
+  - name: context-engineering
+    order: 7
+    purpose: Load the right context for today's work using REPO_MAP.md and recent history.
+
+  - name: planning-and-task-breakdown
+    order: 8
+    purpose: Review existing task plan or create one for the day's work.
+
+  - name: opencode-delegate
+    order: 9
+    purpose: Rate required coding tasks for optimal delegation to the OpenCode sub-agent.

@@ -1,0 +1,25 @@
+# 10-observability-ops
+# Monitoring, logging, alerting, incident response. Keep production healthy.
+# Frequency: As needed
+
+name: 10-observability-ops
+description: Monitoring, logging, alerting, incident response. Keep production healthy.
+frequency: "As needed"
+triggers:
+  - "monitoring"
+  - "logging"
+  - "alerting"
+  - "incident"
+  - "production"
+  - "ops"
+  - "observability"
+  - "SLO"
+skills:
+  - taskflow
+  - state-isolation
+  - observability-and-instrumentation
+  - performance-optimization
+  - security-and-hardening
+  - ci-cd-and-automation
+  - documentation-and-adrs
+  - shipping-and-launch

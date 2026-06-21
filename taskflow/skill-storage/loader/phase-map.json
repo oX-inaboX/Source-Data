@@ -1,0 +1,133 @@
+{
+  "DEFINE": {
+    "description": "Define what to build",
+    "categories": [
+      "00-meta-routing",
+      "01-discovery-context",
+      "02-plan-spec"
+    ],
+    "core_skills": [
+      "taskflow",
+      "interview-me",
+      "idea-refine",
+      "spec-driven-development"
+    ]
+  },
+  "PLAN": {
+    "description": "Break work into tasks",
+    "categories": [
+      "00-meta-routing",
+      "02-plan-spec"
+    ],
+    "core_skills": [
+      "taskflow",
+      "planning-and-task-breakdown",
+      "ponytail"
+    ]
+  },
+  "PREP": {
+    "description": "Isolate state, set up workspace",
+    "categories": [
+      "00-meta-routing"
+    ],
+    "core_skills": [
+      "taskflow",
+      "state-isolation",
+      "repo-structure",
+      "context-engineering"
+    ]
+  },
+  "BUILD": {
+    "description": "Implement the feature",
+    "categories": [
+      "00-meta-routing",
+      "03-build-code"
+    ],
+    "core_skills": [
+      "taskflow",
+      "incremental-implementation",
+      "ponytail",
+      "source-driven-development"
+    ]
+  },
+  "VERIFY": {
+    "description": "Test, debug, verify",
+    "categories": [
+      "00-meta-routing",
+      "04-test-debug"
+    ],
+    "core_skills": [
+      "taskflow",
+      "test-driven-development",
+      "debugging-and-error-recovery"
+    ]
+  },
+  "REVIEW": {
+    "description": "Code review, quality check",
+    "categories": [
+      "00-meta-routing",
+      "05-review-quality"
+    ],
+    "core_skills": [
+      "taskflow",
+      "code-review-and-quality",
+      "unslop"
+    ]
+  },
+  "SHIP": {
+    "description": "Deploy, document, launch",
+    "categories": [
+      "00-meta-routing",
+      "06-git-ci-ship-docs"
+    ],
+    "core_skills": [
+      "taskflow",
+      "git-workflow-and-versioning",
+      "ci-cd-and-automation",
+      "shipping-and-launch"
+    ]
+  },
+  "MLOPS": {
+    "description": "ML training, inference",
+    "categories": [
+      "00-meta-routing",
+      "09-mlops-ai"
+    ],
+    "core_skills": [
+      "taskflow",
+      "spec-driven-development"
+    ]
+  },
+  "MEDIA": {
+    "description": "Creative production",
+    "categories": [
+      "00-meta-routing",
+      "08-media-creative"
+    ],
+    "core_skills": [
+      "taskflow"
+    ]
+  },
+  "RESEARCH": {
+    "description": "Deep research",
+    "categories": [
+      "00-meta-routing",
+      "07-research-data"
+    ],
+    "core_skills": [
+      "taskflow",
+      "academic-deep-research"
+    ]
+  },
+  "OPS": {
+    "description": "Platform integrations",
+    "categories": [
+      "00-meta-routing",
+      "10-platform-integrations",
+      "11-productivity-ops"
+    ],
+    "core_skills": [
+      "taskflow"
+    ]
+  }
+}

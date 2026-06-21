@@ -1,0 +1,19 @@
+# 01-daily-kickoff
+# Start of day / new session orientation. Establishes context, checks state, routes to correct workflow.
+# Frequency: Daily
+
+name: 01-daily-kickoff
+description: Start of day / new session orientation. Establishes context, checks state, routes to correct workflow.
+frequency: "Daily"
+triggers:
+  - "start my day"
+  - "new session"
+  - "what's next"
+  - "daily kickoff"
+  - "morning routine"
+skills:
+  - taskflow
+  - state-isolation
+  - interview-me
+  - idea-refine
+  - context-engineering

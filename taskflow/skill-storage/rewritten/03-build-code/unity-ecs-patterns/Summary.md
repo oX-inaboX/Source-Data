@@ -1,0 +1,19 @@
+# Summary: unity-ecs-patterns
+
+## What it does
+Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component System, Job System, and Burst Compiler.
+
+## When to use it
+Triggered sequentially by the workflow routing script.
+
+## Examples
+See SKILL.md process workflow.
+
+## Use with
+As dictated by the overarching meta-skill state machine.
+
+## Bundle list
+Included in matching architectural bundles.
+
+## Use instead if
+If the gatecheck fails, loop back to this node. If the objective changes, load an alternative node.

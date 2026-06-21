@@ -1,0 +1,24 @@
+# 04-debug-fix
+# Something is broken. Reproduce, localize, fix, guard. Systematic debugging workflow.
+# Frequency: 2-3x/week
+
+name: 04-debug-fix
+description: Something is broken. Reproduce, localize, fix, guard. Systematic debugging workflow.
+frequency: "2-3x/week"
+triggers:
+  - "broken"
+  - "bug"
+  - "failing"
+  - "debug"
+  - "error"
+  - "not working"
+  - "fix this"
+skills:
+  - taskflow
+  - state-isolation
+  - debugging-and-error-recovery
+  - test-driven-development
+  - browser-testing-with-devtools
+  - error-debugging-error-analysis
+  - code-review-and-quality
+  - git-workflow-and-versioning

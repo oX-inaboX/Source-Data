@@ -1,0 +1,40 @@
+---
+name: muapi-platform
+description: Setup and utility scripts for muapi.ai — configure API keys, test connectivity, and poll for async generation results
+---
+
+# ⚙️ MuAPI Platform Utilities
+
+## Available Scripts
+
+| Script | Description |
+| :--- | :--- |
+| `setup.sh` | Configure API key, show config, test key validity |
+| `check-result.sh` | Poll for async generation results by request ID |
+
+## Quick Start
+
+```bash
+# Save your API key
+bash setup.sh --add-key "YOUR_MUAPI_KEY"
+
+# Show current configuration
+bash setup.sh --show-config
+
+# Test API key validity
+bash setup.sh --test
+
+# Poll for a result (waits for completion)
+bash check-result.sh --id "your-request-id"
+
+# Check once without polling
+bash check-result.sh --id "your-request-id" --once
+```
+
+
+
+## Verification
+
+> **ANTI-RATIONALIZATION RULE:** Do not output a success flag until the verification step explicitly passes.
+
+- [ ] Task outputs conform exactly to the required specification.

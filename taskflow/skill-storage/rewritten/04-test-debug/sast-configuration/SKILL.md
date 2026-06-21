@@ -1,0 +1,113 @@
+---
+name: sast-configuration
+description: Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming languages.
+---
+
+# SAST Configuration
+
+## Overview
+
+This skill provides comprehensive guidance for setting up and configuring SAST tools including Semgrep, SonarQube, and CodeQL.
+
+## Use this skill when
+
+- Set up SAST scanning in CI/CD pipelines
+- Create custom security rules for your codebase
+- Configure quality gates and compliance policies
+- Optimize scan performance and reduce false positives
+- Integrate multiple SAST tools for defense-in-depth
+
+## Do not use this skill when
+
+- You only need DAST or manual penetration testing guidance
+- You cannot access source code or CI/CD pipelines
+- You need organizational policy decisions rather than tooling setup
+
+## Instructions
+
+1. Identify languages, repos, and compliance requirements.
+2. Choose tools and define a baseline policy.
+3. Integrate scans into CI/CD with gating thresholds.
+4. Tune rules and suppressions based on false positives.
+5. Track remediation and verify fixes.
+
+## Safety
+
+- Avoid scanning sensitive repos with third-party services without approval.
+- Prevent leaks of secrets in scan artifacts and logs.
+
+## Reference Documentation
+
+- Semgrep Rule Creation - Pattern-based security rule development
+- SonarQube Configuration - Quality gates and profiles
+- CodeQL Setup Guide - Query development and workflows
+
+## Templates & Assets
+
+- semgrep-config.yml - Production-ready Semgrep configuration
+- sonarqube-settings.xml - SonarQube quality profile template
+- run-sast.sh - Automated SAST execution script
+
+## Best Practices
+
+1. **Start with Baseline**
+   - Run initial scan to establish security baseline
+   - Prioritize critical and high severity findings
+   - Create remediation roadmap
+
+2. **Incremental Adoption**
+   - Begin with security-focused rules
+   - Gradually add code quality rules
+   - Implement blocking only for critical issues
+
+3. **False Positive Management**
+   - Document legitimate suppressions
+   - Create allow lists for known safe patterns
+   - Regularly review suppressed findings
+
+4. **Performance Optimization**
+   - Exclude test files and generated code
+   - Use incremental scanning for large codebases
+   - Cache scan results in CI/CD
+
+5. **Team Enablement**
+   - Provide security training for developers
+   - Create internal documentation for common patterns
+   - Establish security champions program
+
+## Related Skills
+
+- OWASP Top 10 Checklist
+- Container Security
+- Dependency Scanning
+
+## Tool Comparison
+
+| Tool | Best For | Language Support | Cost | Integration |
+|------|----------|------------------|------|-------------|
+| Semgrep | Custom rules, fast scans | 30+ languages | Free/Enterprise | Excellent |
+| SonarQube | Code quality + security | 25+ languages | Free/Commercial | Good |
+| CodeQL | Deep analysis, research | 10+ languages | Free (OSS) | GitHub native |
+
+## Next Steps
+
+1. Complete initial SAST tool setup
+2. Run baseline security scan
+3. Create custom rules for organization-specific patterns
+4. Integrate into CI/CD pipeline
+5. Establish security gate policies
+6. Train development team on findings and remediation
+
+## Limitations
+
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+
+
+## Verification
+
+> **ANTI-RATIONALIZATION RULE:** Do not output a success flag until the verification step explicitly passes.
+
+- [ ] Task outputs conform exactly to the required specification.

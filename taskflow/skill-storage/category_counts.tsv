@@ -1,0 +1,14 @@
+category	count
+00-meta-routing	91
+01-discovery-context	34
+02-plan-spec	252
+03-build-code	629
+04-test-debug	67
+05-review-quality	106
+06-git-ci-ship-docs	324
+07-research-data	23
+08-media-creative	74
+09-mlops-ai	22
+10-platform-integrations	66
+11-productivity-ops	25
+99-review-purge-candidates	425

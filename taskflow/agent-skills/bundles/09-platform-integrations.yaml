@@ -1,0 +1,25 @@
+# 09-platform-integrations
+# Integrate with external platforms: GitHub, Discord, Slack, cloud services, APIs.
+# Frequency: As needed
+
+name: 09-platform-integrations
+description: Integrate with external platforms: GitHub, Discord, Slack, cloud services, APIs.
+frequency: "As needed"
+triggers:
+  - "integrate"
+  - "connect to"
+  - "setup"
+  - "configure"
+  - "deploy to"
+skills:
+  - taskflow
+  - state-isolation
+  - api-and-interface-design
+  - github-workflows
+  - ci-cd-and-automation
+  - vercel-automation
+  - cloudflare-tunnel-updater
+  - docker-management
+  - terraform-infrastructure
+  - git-workflow-and-versioning
+  - documentation-and-adrs

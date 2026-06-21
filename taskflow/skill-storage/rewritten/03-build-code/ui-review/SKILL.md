@@ -1,0 +1,51 @@
+---
+name: ui-review
+description: Review UI code for StyleSeed design-system compliance, accessibility, mobile ergonomics, spacing discipline, and implementation quality. Use when use when a component or page should follow the StyleSeed Toss design language.
+---
+
+# UI Review
+
+## Overview
+
+Part of [StyleSeed](https://github.com/bitjaru/styleseed), this skill audits UI code against the Toss seed's conventions instead of reviewing it as generic frontend work. It focuses on design-token discipline, component ergonomics, accessibility, mobile readiness, typography, and spacing consistency.
+
+## When to Use
+
+- Use when a component or page should follow the StyleSeed Toss design language
+- Use when reviewing a UI-heavy PR for consistency and design-system violations
+- Use when the output looks "mostly fine" but feels off in subtle ways
+- Use when you need a structured review with concrete fixes
+
+## Output Format
+
+Return:
+1. A verdict: Pass, Needs Improvement, or Fail
+2. A prioritized list of issues with file and line references when available
+3. Concrete fixes for each issue
+4. Any open questions where the design intent is ambiguous
+
+## Best Practices
+
+- Review against the seed, not against personal taste
+- Separate stylistic drift from real usability or accessibility bugs
+- Prefer actionable diffs over abstract criticism
+- Call out duplication when an existing component already solves the problem
+
+## Additional Resources
+
+- [StyleSeed repository](https://github.com/bitjaru/styleseed)
+- [Source skill](https://github.com/bitjaru/styleseed/blob/main/seeds/toss/.claude/skills/ui-review/SKILL.md)
+
+## Limitations
+
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+
+
+## Verification
+
+> **ANTI-RATIONALIZATION RULE:** Do not output a success flag until the verification step explicitly passes.
+
+- [ ] Task outputs conform exactly to the required specification.

@@ -1,0 +1,58 @@
+---
+name: observability-monitoring-monitor-setup
+description: You are a monitoring and observability expert specializing in implementing comprehensive monitoring solutions. Set up metrics collection, distributed tracing, log aggregation, and create insightful da
+---
+
+# Monitoring and Observability Setup
+
+## Context
+
+The user needs to implement or improve monitoring and observability. Focus on the three pillars of observability (metrics, logs, traces), setting up monitoring infrastructure, creating actionable dashboards, and establishing effective alerting strategies.
+
+## Use this skill when
+
+- Working on monitoring and observability setup tasks or workflows
+- Needing guidance, best practices, or checklists for monitoring and observability setup
+
+## Do not use this skill when
+
+- The task is unrelated to monitoring and observability setup
+- You need a different domain or tool outside this scope
+
+## Instructions
+
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
+- If detailed examples are required, open `resources/implementation-playbook.md`.
+
+## Output Format
+
+1. **Infrastructure Assessment**: Current monitoring capabilities analysis
+2. **Monitoring Architecture**: Complete monitoring stack design
+3. **Implementation Plan**: Step-by-step deployment guide
+4. **Metric Definitions**: Comprehensive metrics catalog
+5. **Dashboard Templates**: Ready-to-use Grafana dashboards
+6. **Alert Runbooks**: Detailed alert response procedures
+7. **SLO Definitions**: Service level objectives and error budgets
+8. **Integration Guide**: Service instrumentation instructions
+
+Focus on creating a monitoring system that provides actionable insights, reduces MTTR, and enables proactive issue detection.
+
+## Resources
+
+- `resources/implementation-playbook.md` for detailed patterns and examples.
+
+## Limitations
+
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+
+
+## Verification
+
+> **ANTI-RATIONALIZATION RULE:** Do not output a success flag until the verification step explicitly passes.
+
+- [ ] Task outputs conform exactly to the required specification.

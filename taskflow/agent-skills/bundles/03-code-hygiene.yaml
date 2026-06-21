@@ -1,0 +1,26 @@
+# 03-code-hygiene
+# Review, clean up, refactor existing code. Quality pass without new features.
+# Frequency: Daily
+
+name: 03-code-hygiene
+description: Review, clean up, refactor existing code. Quality pass without new features.
+frequency: "Daily"
+triggers:
+  - "review"
+  - "clean up"
+  - "quality pass"
+  - "refactor"
+  - "tech debt"
+  - "code quality"
+skills:
+  - taskflow
+  - state-isolation
+  - code-review-and-quality
+  - unslop
+  - code-refactoring-tech-debt
+  - repo-structure
+  - performance-optimization
+  - security-and-hardening
+  - deprecation-and-migration
+  - documentation-and-adrs
+  - git-workflow-and-versioning

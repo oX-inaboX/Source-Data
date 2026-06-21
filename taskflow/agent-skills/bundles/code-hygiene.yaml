@@ -1,0 +1,61 @@
+name: code-hygiene
+description: Quality pass on existing code — review, security, performance, unslop, documentation update.
+frequency: daily
+triggers:
+  - "review this"
+  - "clean up"
+  - "code quality pass"
+  - "refactor"
+  - "hygiene check"
+  - "quality gate"
+
+skills:
+  - name: bundle
+    order: 1
+    purpose: Load the meta-skill protocol for execution.
+
+  - name: state-isolation
+    order: 2
+    purpose: Verify branch isolation before making any changes.
+
+  - name: interview-me
+    order: 3
+    purpose: Surface what the user actually wants before any plan, spec, or code exists.
+
+  - name: idea-refine
+    order: 4
+    purpose: Refine vague ideas through structured divergent and convergent thinking.
+
+  - name: ponytail
+    order: 5
+    purpose: Enforce minimal code and YAGNI before any changes.
+
+  - name: repo-structure
+    order: 6
+    purpose: Audit structure before reviewing and refactoring.
+
+  - name: code-review-and-quality
+    order: 7
+    purpose: Five-axis review — correctness, readability, architecture, security, performance.
+
+  - name: opencode-delegate
+    order: 8
+    purpose: Complexity gate — scores task, rates Full/Partial/No OC, outputs routing directive for remaining skills.
+
+  # --- CODING PHASE (gated by opencode-delegate) ---
+  
+  - name: security-and-hardening
+    order: 9
+    purpose: OWASP Top 10, secrets handling, auth/authz, dependency CVEs.
+
+  - name: performance-optimization
+    order: 10
+    purpose: Measure-first optimization — no N+1, no unbounded ops.
+
+  - name: unslop
+    order: 11
+    purpose: Eradicate AI-generated mechanical slop from all changed files.
+
+  - name: documentation-and-adrs
+    order: 12
+    purpose: Update docs/ADRs for any changes made during hygiene pass.

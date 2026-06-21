@@ -1,0 +1,58 @@
+name: debug-fix
+description: Investigate a bug — isolate on branch, reproduce, localize, fix, regression test, clean commit.
+frequency: 2-3x/week
+triggers:
+  - "this is broken"
+  - "fix the bug"
+  - "why is this failing"
+  - "debug this"
+  - "error in X"
+  - "not working"
+  - "investigate"
+
+skills:
+  - name: bundle
+    order: 1
+    purpose: Load the meta-skill protocol for execution.
+
+  - name: state-isolation
+    order: 2
+    purpose: Isolate fix on a branch so main stays clean.
+
+  - name: interview-me
+    order: 3
+    purpose: Surface what the user actually wants before any plan, spec, or code exists.
+
+  - name: idea-refine
+    order: 4
+    purpose: Refine vague ideas through structured divergent and convergent thinking.
+
+  - name: ponytail
+    order: 5
+    purpose: Enforce minimal code and YAGNI before investigating the fix.
+
+  - name: debugging-and-error-recovery
+    order: 6
+    purpose: Reproduce → localize → fix → guard. Systematic debugging.
+
+  - name: opencode-delegate
+    order: 7
+    purpose: Complexity gate — scores task, rates Full/Partial/No OC, outputs routing directive for remaining skills.
+
+  # --- CODING PHASE (gated by opencode-delegate) ---
+  
+  - name: test-driven-development
+    order: 8
+    purpose: Write regression test proving the bug is fixed and can't recur.
+
+  - name: doubt-driven-development
+    order: 9
+    purpose: Cross-examine the fix — is this the root cause or a symptom?
+
+  - name: unslop
+    order: 10
+    purpose: Clean the fix output — no mechanical AI slop in the patch.
+
+  - name: git-workflow-and-versioning
+    order: 11
+    purpose: Atomic commit with descriptive message referencing the bug.

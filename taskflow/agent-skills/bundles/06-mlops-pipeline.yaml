@@ -1,0 +1,31 @@
+# 06-mlops-pipeline
+# ML operations: training, fine-tuning, inference, evaluation. Model lifecycle management.
+# Frequency: As needed
+
+name: 06-mlops-pipeline
+description: ML operations: training, fine-tuning, inference, evaluation. Model lifecycle management.
+frequency: "As needed"
+triggers:
+  - "train"
+  - "fine-tune"
+  - "model"
+  - "inference"
+  - "ml"
+  - "ai model"
+  - "llm"
+  - "deploy model"
+skills:
+  - taskflow
+  - state-isolation
+  - spec-driven-development
+  - planning-and-task-breakdown
+  - axolotl
+  - fine-tuning-with-trl
+  - unsloth
+  - llama-cpp
+  - outlines
+  - serving-llms-vllm
+  - huggingface-hub
+  - evaluating-llms-harness
+  - test-driven-development
+  - git-workflow-and-versioning

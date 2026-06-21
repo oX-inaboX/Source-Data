@@ -1,0 +1,32 @@
+# 02-feature-build
+# Build a new feature from spec to shipping. Full lifecycle: define, plan, build, test, review, ship.
+# Frequency: 2-3x/week
+
+name: 02-feature-build
+description: Build a new feature from spec to shipping. Full lifecycle: define, plan, build, test, review, ship.
+frequency: "2-3x/week"
+triggers:
+  - "build this"
+  - "implement X"
+  - "new feature"
+  - "add functionality"
+  - "create a feature"
+skills:
+  - taskflow
+  - state-isolation
+  - interview-me
+  - idea-refine
+  - spec-driven-development
+  - planning-and-task-breakdown
+  - context-engineering
+  - incremental-implementation
+  - ponytail
+  - source-driven-development
+  - doubt-driven-development
+  - test-driven-development
+  - code-review-and-quality
+  - unslop
+  - git-workflow-and-versioning
+  - ci-cd-and-automation
+  - documentation-and-adrs
+  - shipping-and-launch

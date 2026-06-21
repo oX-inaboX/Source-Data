@@ -1,0 +1,113 @@
+name: feature
+description: Full feature lifecycle — isolate, spec, plan, build incrementally, test, review, clean commit.
+frequency: 2-3x/week
+triggers:
+  - "build this feature"
+  - "implement X"
+  - "new feature"
+  - "build auto"
+  - "let's build"
+  - "start implementing"
+
+skills:
+  - name: bundle
+    order: 1
+    purpose: Load the meta-skill protocol for execution.
+
+  - name: state-isolation
+    order: 2
+    purpose: Cut feature branch, ensure clean working tree.
+
+  - name: interview-me
+    order: 3
+    purpose: Surface what the user actually wants before any plan, spec, or code exists.
+
+  - name: idea-refine
+    order: 4
+    purpose: Refine vague ideas through structured divergent and convergent thinking.
+
+  - name: spec-driven-development
+    order: 5
+    purpose: Define or verify spec exists with acceptance criteria.
+
+  - name: planning-and-task-breakdown
+    order: 6
+    purpose: Break spec into verifiable slices with dependency order.
+
+  - name: repo-structure
+    order: 7
+    purpose: Audit codebase to map where changes will go.
+
+  - name: ponytail
+    order: 8
+    purpose: Enforce minimal code and YAGNI before coding begins.
+
+  - name: opencode-delegate
+    order: 9
+    purpose: Complexity gate — scores task, rates Full/Partial/No OC, outputs routing directive for remaining skills.
+
+  # --- CODING PHASE (gated by opencode-delegate) ---
+  
+  - name: incremental-implementation
+    order: 10
+    purpose: Build slice by slice following the plan.
+
+  - name: context-engineering
+    order: 11
+    purpose: Load right context at the right time.
+
+  - name: source-driven-development
+    order: 12
+    purpose: Verify against official docs before implementing.
+
+  - name: doubt-driven-development
+    order: 13
+    purpose: Cross-examine non-trivial decisions in-flight.
+
+  - name: frontend-ui-engineering
+    order: 14
+    purpose: Production-quality UI with accessibility.
+
+  - name: test-driven-development
+    order: 15
+    purpose: Prove each slice works.
+
+  - name: api-and-interface-design
+    order: 16
+    purpose: Stable interfaces with clear contracts.
+
+  - name: browser-testing-with-devtools
+    order: 17
+    purpose: Chrome DevTools runtime verification.
+
+  - name: debugging-and-error-recovery
+    order: 18
+    purpose: Reproduce → localize → fix → guard.
+
+  - name: code-review-and-quality
+    order: 19
+    purpose: Five-axis self-review before handoff.
+
+  - name: unslop
+    order: 20
+    purpose: Score 0 required — eradicate mechanical AI slop.
+
+  - name: ci-cd-and-automation
+    order: 21
+    purpose: Automated quality gates on every change.
+
+  - name: deprecation-and-migration
+    order: 22
+    purpose: Retire old systems safely when needed.
+
+  - name: documentation-and-adrs
+    order: 23
+    purpose: Document decisions.
+
+  - name: observability-and-instrumentation
+    order: 24
+    purpose: Structured logs, RED metrics, traces.
+
+  - name: shipping-and-launch
+    order: 25
+    purpose: Pre-launch checklist, rollback plan.

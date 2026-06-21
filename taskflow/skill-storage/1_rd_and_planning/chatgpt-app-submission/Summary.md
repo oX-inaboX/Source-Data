@@ -1,0 +1,19 @@
+# Summary: chatgpt-app-submission
+
+## What it does
+Inspect a ChatGPT Apps MCP server codebase and generate chatgpt-app-submission.json with app info suggestions, tool hint justifications, test cases, and negative test cases, then report review-check findings and outputSchema warnings for submission review.
+
+## When to use it
+Triggered sequentially by the workflow routing script.
+
+## Examples
+See SKILL.md process workflow.
+
+## Use with
+As dictated by the overarching meta-skill state machine.
+
+## Bundle list
+Included in matching architectural bundles.
+
+## Use instead if
+If the gatecheck fails, loop back to this node. If the objective changes, load an alternative node.

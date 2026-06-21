@@ -1,0 +1,30 @@
+# 08-media-production
+# Creative content: video, images, comics, music, design. Media generation and editing pipeline.
+# Frequency: As needed
+
+name: 08-media-production
+description: Creative content: video, images, comics, music, design. Media generation and editing pipeline.
+frequency: "As needed"
+triggers:
+  - "create video"
+  - "generate image"
+  - "comic"
+  - "music"
+  - "design"
+  - "media"
+  - "creative"
+skills:
+  - taskflow
+  - baoyu-comic
+  - baoyu-infographic
+  - baoyu-article-illustrator
+  - video-production
+  - pixel-art
+  - ascii-art-tools
+  - gif-search
+  - spotify
+  - youtube-content
+  - audiocraft-audio-generation
+  - comfyui
+  - blender-mcp
+  - touchdesigner-mcp

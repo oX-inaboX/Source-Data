@@ -1,0 +1,23 @@
+# 07-research-analysis
+# Deep research, literature review, competitive intelligence. Academic rigor with citations.
+# Frequency: As needed
+
+name: 07-research-analysis
+description: Deep research, literature review, competitive intelligence. Academic rigor with citations.
+frequency: "As needed"
+triggers:
+  - "research"
+  - "literature review"
+  - "competitive analysis"
+  - "investigate"
+  - "deep dive"
+  - "analyze"
+skills:
+  - taskflow
+  - interview-me
+  - idea-refine
+  - academic-deep-research
+  - arxiv
+  - blogwatcher
+  - research-paper-writing
+  - documentation-and-adrs

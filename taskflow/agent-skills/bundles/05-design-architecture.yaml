@@ -1,0 +1,23 @@
+# 05-design-architecture
+# Design APIs, interfaces, architecture. Plan before code. Establish contracts and boundaries.
+# Frequency: As needed
+
+name: 05-design-architecture
+description: Design APIs, interfaces, architecture. Plan before code. Establish contracts and boundaries.
+frequency: "As needed"
+triggers:
+  - "design"
+  - "architecture"
+  - "API design"
+  - "interface"
+  - "plan this"
+  - "how should I structure"
+skills:
+  - taskflow
+  - state-isolation
+  - interview-me
+  - spec-driven-development
+  - planning-and-task-breakdown
+  - api-and-interface-design
+  - architecture-diagram
+  - documentation-and-adrs

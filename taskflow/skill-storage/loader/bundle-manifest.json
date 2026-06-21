@@ -1,0 +1,1224 @@
+{
+  "meta": {
+    "version": "1.0",
+    "total_bundles": 14,
+    "total_skills_indexed": 2134,
+    "generated": "2026-06-20"
+  },
+  "bundles": {
+    "01-daily-kickoff": {
+      "name": "01-daily-kickoff",
+      "description": "Start of day / new session orientation. Establishes context, checks state, routes to correct workflow.",
+      "frequency": "Daily",
+      "triggers": [
+        "start my day",
+        "new session",
+        "what's next",
+        "daily kickoff",
+        "morning routine"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "interview-me",
+          "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an",
+          "category": "00-meta-routing",
+          "size": 9338
+        },
+        {
+          "name": "idea-refine",
+          "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a",
+          "category": "00-meta-routing",
+          "size": 3838
+        },
+        {
+          "name": "context-engineering",
+          "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+          "category": "00-meta-routing",
+          "size": 5896
+        }
+      ],
+      "skill_count": 5,
+      "summary": "01-daily-kickoff: Start of day / new session orientation. Establishes context, checks state, routes to correct workflow. (5 skills, Daily)"
+    },
+    "02-feature-build": {
+      "name": "02-feature-build",
+      "description": "Build a new feature from spec to shipping. Full lifecycle: define, plan, build, test, review, ship.",
+      "frequency": "2-3x/week",
+      "triggers": [
+        "build this",
+        "implement X",
+        "new feature",
+        "add functionality",
+        "create a feature"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "interview-me",
+          "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an",
+          "category": "00-meta-routing",
+          "size": 9338
+        },
+        {
+          "name": "idea-refine",
+          "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a",
+          "category": "00-meta-routing",
+          "size": 3838
+        },
+        {
+          "name": "spec-driven-development",
+          "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only exist as a vague ide",
+          "category": "00-meta-routing",
+          "size": 3937
+        },
+        {
+          "name": "planning-and-task-breakdown",
+          "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scop",
+          "category": "00-meta-routing",
+          "size": 4533
+        },
+        {
+          "name": "context-engineering",
+          "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+          "category": "00-meta-routing",
+          "size": 5896
+        },
+        {
+          "name": "incremental-implementation",
+          "description": "Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when a task feels too big",
+          "category": "00-meta-routing",
+          "size": 5183
+        },
+        {
+          "name": "ponytail",
+          "description": "Enforces the laziest solution that actually works \u2014 simplest, shortest, most minimal. Channels a senior dev who questions whether the task needs to exist at all (YAGNI), reaches for stdlib before cust",
+          "category": "00-meta-routing",
+          "size": 8373
+        },
+        {
+          "name": "source-driven-development",
+          "description": "Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code free from outdated patterns. Use when building with any framework or library where c",
+          "category": "00-meta-routing",
+          "size": 3944
+        },
+        {
+          "name": "doubt-driven-development",
+          "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, when working in unfamiliar code, when stakes are high (product",
+          "category": "00-meta-routing",
+          "size": 8536
+        },
+        {
+          "name": "test-driven-development",
+          "description": "Drives development with tests. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to",
+          "category": "00-meta-routing",
+          "size": 7641
+        },
+        {
+          "name": "code-review-and-quality",
+          "description": "Conducts multi-axis code review with integrated simplification patterns. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to ass",
+          "category": "00-meta-routing",
+          "size": 14684
+        },
+        {
+          "name": "unslop",
+          "description": "Eradicates mechanical AI slop from code, prose, UI, and repository structures using deterministic scanning and targeted refactoring. Use after writing or editing any file, during code review, or when ",
+          "category": "00-meta-routing",
+          "size": 2789
+        },
+        {
+          "name": "git-workflow-and-versioning",
+          "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
+          "category": "00-meta-routing",
+          "size": 6966
+        },
+        {
+          "name": "ci-cd-and-automation",
+          "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment stra",
+          "category": "00-meta-routing",
+          "size": 5872
+        },
+        {
+          "name": "documentation-and-adrs",
+          "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to ",
+          "category": "00-meta-routing",
+          "size": 4181
+        },
+        {
+          "name": "shipping-and-launch",
+          "description": "Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollb",
+          "category": "00-meta-routing",
+          "size": 3283
+        }
+      ],
+      "skill_count": 18,
+      "summary": "02-feature-build: Build a new feature from spec to shipping. Full lifecycle: define, plan, build, test, review, ship. (18 skills, 2-3x/week)"
+    },
+    "03-code-hygiene": {
+      "name": "03-code-hygiene",
+      "description": "Review, clean up, refactor existing code. Quality pass without new features.",
+      "frequency": "Daily",
+      "triggers": [
+        "review",
+        "clean up",
+        "quality pass",
+        "refactor",
+        "tech debt",
+        "code quality"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "code-review-and-quality",
+          "description": "Conducts multi-axis code review with integrated simplification patterns. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to ass",
+          "category": "00-meta-routing",
+          "size": 14684
+        },
+        {
+          "name": "unslop",
+          "description": "Eradicates mechanical AI slop from code, prose, UI, and repository structures using deterministic scanning and targeted refactoring. Use after writing or editing any file, during code review, or when ",
+          "category": "00-meta-routing",
+          "size": 2789
+        },
+        {
+          "name": "code-refactoring-tech-debt",
+          "description": "You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software projects. Analyze the codebase to uncover debt, assess its impact, and create acti",
+          "category": "02-plan-spec",
+          "size": 2685
+        },
+        {
+          "name": "repo-structure",
+          "description": "Audits, flattens, and optimizes repository directory structures to maximize LLM context windows, prevent hallucinated paths, and ensure autonomous agents can navigate the codebase deterministically. U",
+          "category": "00-meta-routing",
+          "size": 5998
+        },
+        {
+          "name": "performance-optimization",
+          "description": "Optimizes application performance. Use when performance requirements exist, when you suspect performance regressions, or when Core Web Vitals or load times need improvement. Use when profiling reveals",
+          "category": "00-meta-routing",
+          "size": 3563
+        },
+        {
+          "name": "security-and-hardening",
+          "description": "Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that accepts untrusted data, manages user sess",
+          "category": "00-meta-routing",
+          "size": 9248
+        },
+        {
+          "name": "deprecation-and-migration",
+          "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existi",
+          "category": "00-meta-routing",
+          "size": 5282
+        },
+        {
+          "name": "documentation-and-adrs",
+          "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to ",
+          "category": "00-meta-routing",
+          "size": 4181
+        },
+        {
+          "name": "git-workflow-and-versioning",
+          "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
+          "category": "00-meta-routing",
+          "size": 6966
+        }
+      ],
+      "skill_count": 11,
+      "summary": "03-code-hygiene: Review, clean up, refactor existing code. Quality pass without new features. (11 skills, Daily)"
+    },
+    "04-debug-fix": {
+      "name": "04-debug-fix",
+      "description": "Something is broken. Reproduce, localize, fix, guard. Systematic debugging workflow.",
+      "frequency": "2-3x/week",
+      "triggers": [
+        "broken",
+        "bug",
+        "failing",
+        "debug",
+        "error",
+        "not working",
+        "fix this"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "debugging-and-error-recovery",
+          "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to findin",
+          "category": "00-meta-routing",
+          "size": 4868
+        },
+        {
+          "name": "test-driven-development",
+          "description": "Drives development with tests. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to",
+          "category": "00-meta-routing",
+          "size": 7641
+        },
+        {
+          "name": "browser-testing-with-devtools",
+          "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyze network requests, ",
+          "category": "00-meta-routing",
+          "size": 4343
+        },
+        {
+          "name": "error-debugging-error-analysis",
+          "description": "You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solutions.",
+          "category": "04-test-debug",
+          "size": 2248
+        },
+        {
+          "name": "code-review-and-quality",
+          "description": "Conducts multi-axis code review with integrated simplification patterns. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to ass",
+          "category": "00-meta-routing",
+          "size": 14684
+        },
+        {
+          "name": "git-workflow-and-versioning",
+          "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
+          "category": "00-meta-routing",
+          "size": 6966
+        }
+      ],
+      "skill_count": 8,
+      "summary": "04-debug-fix: Something is broken. Reproduce, localize, fix, guard. Systematic debugging workflow. (8 skills, 2-3x/week)"
+    },
+    "05-design-architecture": {
+      "name": "05-design-architecture",
+      "description": "Design APIs, interfaces, architecture. Plan before code. Establish contracts and boundaries.",
+      "frequency": "As needed",
+      "triggers": [
+        "design",
+        "architecture",
+        "API design",
+        "interface",
+        "plan this",
+        "how should I structure"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "interview-me",
+          "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an",
+          "category": "00-meta-routing",
+          "size": 9338
+        },
+        {
+          "name": "spec-driven-development",
+          "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only exist as a vague ide",
+          "category": "00-meta-routing",
+          "size": 3937
+        },
+        {
+          "name": "planning-and-task-breakdown",
+          "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scop",
+          "category": "00-meta-routing",
+          "size": 4533
+        },
+        {
+          "name": "api-and-interface-design",
+          "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or es",
+          "category": "00-meta-routing",
+          "size": 2697
+        },
+        {
+          "name": "architecture-diagram",
+          "description": "Dark-themed SVG architecture/cloud/infra diagrams as HTML.",
+          "category": "02-plan-spec",
+          "size": 2537
+        },
+        {
+          "name": "documentation-and-adrs",
+          "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to ",
+          "category": "00-meta-routing",
+          "size": 4181
+        }
+      ],
+      "skill_count": 8,
+      "summary": "05-design-architecture: Design APIs, interfaces, architecture. Plan before code. Establish contracts and boundaries. (8 skills, As needed)"
+    },
+    "06-mlops-pipeline": {
+      "name": "06-mlops-pipeline",
+      "description": "ML operations: training, fine-tuning, inference, evaluation. Model lifecycle management.",
+      "frequency": "As needed",
+      "triggers": [
+        "train",
+        "fine-tune",
+        "model",
+        "inference",
+        "ml",
+        "ai model",
+        "llm",
+        "deploy model"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "spec-driven-development",
+          "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only exist as a vague ide",
+          "category": "00-meta-routing",
+          "size": 3937
+        },
+        {
+          "name": "planning-and-task-breakdown",
+          "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scop",
+          "category": "00-meta-routing",
+          "size": 4533
+        },
+        {
+          "name": "axolotl",
+          "description": "Axolotl: YAML LLM fine-tuning (LoRA, DPO, GRPO).",
+          "category": "09-mlops-ai",
+          "size": 1030
+        },
+        {
+          "name": "fine-tuning-with-trl",
+          "description": "TRL: SFT, DPO, PPO, GRPO, reward modeling for LLM RLHF.",
+          "category": "09-mlops-ai",
+          "size": 4768
+        },
+        {
+          "name": "unsloth",
+          "description": "Unsloth: 2-5x faster LoRA/QLoRA fine-tuning, less VRAM.",
+          "category": "09-mlops-ai",
+          "size": 752
+        },
+        {
+          "name": "llama-cpp",
+          "description": "llama.cpp local GGUF inference + HF Hub model discovery. Use when run local models on CPU, Apple Silicon, CUDA, ROCm, or Intel GPUs.",
+          "category": "09-mlops-ai",
+          "size": 5379
+        },
+        {
+          "name": "outlines",
+          "description": "Outlines: structured JSON/regex/Pydantic LLM generation.",
+          "category": "09-mlops-ai",
+          "size": 2524
+        },
+        {
+          "name": "serving-llms-vllm",
+          "description": "vLLM: high-throughput LLM serving, OpenAI API, quantization.",
+          "category": "09-mlops-ai",
+          "size": 4114
+        },
+        {
+          "name": "huggingface-hub",
+          "description": "HuggingFace hf CLI: search/download/upload models, datasets.",
+          "category": "09-mlops-ai",
+          "size": 426
+        },
+        {
+          "name": "evaluating-llms-harness",
+          "description": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).",
+          "category": "09-mlops-ai",
+          "size": 3999
+        },
+        {
+          "name": "test-driven-development",
+          "description": "Drives development with tests. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to",
+          "category": "00-meta-routing",
+          "size": 7641
+        },
+        {
+          "name": "git-workflow-and-versioning",
+          "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
+          "category": "00-meta-routing",
+          "size": 6966
+        }
+      ],
+      "skill_count": 14,
+      "summary": "06-mlops-pipeline: ML operations: training, fine-tuning, inference, evaluation. Model lifecycle management. (14 skills, As needed)"
+    },
+    "07-research-analysis": {
+      "name": "07-research-analysis",
+      "description": "Deep research, literature review, competitive intelligence. Academic rigor with citations.",
+      "frequency": "As needed",
+      "triggers": [
+        "research",
+        "literature review",
+        "competitive analysis",
+        "investigate",
+        "deep dive",
+        "analyze"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "interview-me",
+          "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an",
+          "category": "00-meta-routing",
+          "size": 9338
+        },
+        {
+          "name": "idea-refine",
+          "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a",
+          "category": "00-meta-routing",
+          "size": 3838
+        },
+        {
+          "name": "academic-deep-research",
+          "description": "Transparent, rigorous research with full methodology \u2014 not a black-box API wrapper. Conducts exhaustive investigation through mandated 2-cycle research per theme, APA 7th citations, evidence hierarchy",
+          "category": "03-build-code",
+          "size": 1162
+        },
+        {
+          "name": "arxiv",
+          "description": "Search arXiv papers by keyword, author, category, or ID.",
+          "category": "03-build-code",
+          "size": 6023
+        },
+        {
+          "name": "blogwatcher",
+          "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
+          "category": "07-research-data",
+          "size": 2260
+        },
+        {
+          "name": "research-paper-writing",
+          "description": "Write ML papers for NeurIPS/ICML/ICLR: design\u2192submit.",
+          "category": "01-discovery-context",
+          "size": 9613
+        },
+        {
+          "name": "documentation-and-adrs",
+          "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to ",
+          "category": "00-meta-routing",
+          "size": 4181
+        }
+      ],
+      "skill_count": 8,
+      "summary": "07-research-analysis: Deep research, literature review, competitive intelligence. Academic rigor with citations. (8 skills, As needed)"
+    },
+    "08-media-production": {
+      "name": "08-media-production",
+      "description": "Creative content: video, images, comics, music, design. Media generation and editing pipeline.",
+      "frequency": "As needed",
+      "triggers": [
+        "create video",
+        "generate image",
+        "comic",
+        "music",
+        "design",
+        "media",
+        "creative"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "baoyu-comic",
+          "description": "Knowledge comics (\u77e5\u8bc6\u6f2b\u753b): educational, biography, tutorial.",
+          "category": "08-media-creative",
+          "size": 5856
+        },
+        {
+          "name": "baoyu-infographic",
+          "description": "Infographics: 21 layouts x 21 styles (\u4fe1\u606f\u56fe, \u53ef\u89c6\u5316).",
+          "category": "08-media-creative",
+          "size": 6951
+        },
+        {
+          "name": "baoyu-article-illustrator",
+          "description": "Article illustrations: type \u00d7 style \u00d7 palette consistency.",
+          "category": "08-media-creative",
+          "size": 5489
+        },
+        {
+          "name": "video-production",
+          "description": "Produce videos: ASCII art video, Manim math animations, and p5.js creative coding. Use for any video generation from animated explainers to generative art.",
+          "category": "06-git-ci-ship-docs",
+          "size": 337
+        },
+        {
+          "name": "pixel-art",
+          "description": "Pixel art w/ era palettes (NES, Game Boy, PICO-8). Use when user wants retro pixel art from a source image.",
+          "category": "08-media-creative",
+          "size": 5235
+        },
+        {
+          "name": "ascii-art-tools",
+          "description": "ASCII art generation: text banners (pyfiglet), cowsay, boxes, image-to-ascii, and ASCII video production. Use for terminal art, banners, and animated ASCII output.",
+          "category": "06-git-ci-ship-docs",
+          "size": 1416
+        },
+        {
+          "name": "gif-search",
+          "description": "Search/download GIFs from Tenor via curl + jq.",
+          "category": "08-media-creative",
+          "size": 2227
+        },
+        {
+          "name": "spotify",
+          "description": "Spotify: play, search, queue, manage playlists and devices.",
+          "category": "03-build-code",
+          "size": 3220
+        },
+        {
+          "name": "youtube-content",
+          "description": "YouTube transcripts to summaries, threads, blogs.",
+          "category": "08-media-creative",
+          "size": 2769
+        },
+        {
+          "name": "audiocraft-audio-generation",
+          "description": "AudioCraft: MusicGen text-to-music, AudioGen text-to-sound.",
+          "category": "08-media-creative",
+          "size": 1723
+        },
+        {
+          "name": "comfyui",
+          "description": "Generate images, video, and audio with ComfyUI \u2014 install, launch, manage nodes/models, run workflows with parameter injection. Uses the official comfy-cli for lifecycle and direct REST/WebSocket API f",
+          "category": "03-build-code",
+          "size": 13959
+        },
+        {
+          "name": "blender-mcp",
+          "description": "Control Blender directly from Hermes via socket connection to the blender-mcp addon. Create 3D objects, materials, animations, and run arbitrary Blender Python (bpy) code. Use when user wants to creat",
+          "category": "03-build-code",
+          "size": 2672
+        },
+        {
+          "name": "touchdesigner-mcp",
+          "description": "Control a running TouchDesigner instance via twozero MCP \u2014 create operators, set parameters, wire connections, execute Python, build real-time visuals. 36 native tools.",
+          "category": "03-build-code",
+          "size": 7564
+        }
+      ],
+      "skill_count": 14,
+      "summary": "08-media-production: Creative content: video, images, comics, music, design. Media generation and editing pipeline. (14 skills, As needed)"
+    },
+    "09-platform-integrations": {
+      "name": "09-platform-integrations",
+      "description": "Integrate with external platforms: GitHub, Discord, Slack, cloud services, APIs.",
+      "frequency": "As needed",
+      "triggers": [
+        "integrate",
+        "connect to",
+        "setup",
+        "configure",
+        "deploy to"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "api-and-interface-design",
+          "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or es",
+          "category": "00-meta-routing",
+          "size": 2697
+        },
+        {
+          "name": "github-workflows",
+          "description": "Complete GitHub workflow: auth, repos, issues, PRs, code review, codebase analysis. Use when working with GitHub in any capacity.",
+          "category": "03-build-code",
+          "size": 2469
+        },
+        {
+          "name": "ci-cd-and-automation",
+          "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment stra",
+          "category": "00-meta-routing",
+          "size": 5872
+        },
+        {
+          "name": "vercel-automation",
+          "description": "Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects, and teams. Always search tools first for current schemas.",
+          "category": "02-plan-spec",
+          "size": 3315
+        },
+        {
+          "name": "cloudflare-tunnel-updater",
+          "description": "Update Cloudflare tunnel URLs across Hermes config and docs files",
+          "category": "01-discovery-context",
+          "size": 2015
+        },
+        {
+          "name": "docker-management",
+          "description": "Manage Docker containers, images, volumes, networks, and Compose stacks \u2014 lifecycle ops, debugging, cleanup, and Dockerfile optimization. Use when run, stop, restart, remove, or inspect containers.",
+          "category": "03-build-code",
+          "size": 4557
+        },
+        {
+          "name": "terraform-infrastructure",
+          "description": "Terraform infrastructure as code workflow for provisioning cloud resources, creating reusable modules, and managing infrastructure at scale.",
+          "category": "03-build-code",
+          "size": 1252
+        },
+        {
+          "name": "git-workflow-and-versioning",
+          "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
+          "category": "00-meta-routing",
+          "size": 6966
+        },
+        {
+          "name": "documentation-and-adrs",
+          "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to ",
+          "category": "00-meta-routing",
+          "size": 4181
+        }
+      ],
+      "skill_count": 11,
+      "summary": "09-platform-integrations: Integrate with external platforms: GitHub, Discord, Slack, cloud services, APIs. (11 skills, As needed)"
+    },
+    "10-observability-ops": {
+      "name": "10-observability-ops",
+      "description": "Monitoring, logging, alerting, incident response. Keep production healthy.",
+      "frequency": "As needed",
+      "triggers": [
+        "monitoring",
+        "logging",
+        "alerting",
+        "incident",
+        "production",
+        "ops",
+        "observability",
+        "SLO"
+      ],
+      "skills": [
+        {
+          "name": "taskflow",
+          "description": "Discovers and invokes agent skills for any codebase or repository. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs",
+          "category": "00-meta-routing",
+          "size": 10558
+        },
+        {
+          "name": "state-isolation",
+          "description": "Enforces the Whiteboard Architecture Constraint by isolating the local workspace. Cleans the tree, syncs the remote source of truth, and cuts a safe isolated feature branch before active engineering b",
+          "category": "00-meta-routing",
+          "size": 5431
+        },
+        {
+          "name": "observability-and-instrumentation",
+          "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence ",
+          "category": "00-meta-routing",
+          "size": 4146
+        },
+        {
+          "name": "performance-optimization",
+          "description": "Optimizes application performance. Use when performance requirements exist, when you suspect performance regressions, or when Core Web Vitals or load times need improvement. Use when profiling reveals",
+          "category": "00-meta-routing",
+          "size": 3563
+        },
+        {
+          "name": "security-and-hardening",
+          "description": "Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that accepts untrusted data, manages user sess",
+          "category": "00-meta-routing",
+          "size": 9248
+        },
+        {
+          "name": "ci-cd-and-automation",
+          "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment stra",
+          "category": "00-meta-routing",
+          "size": 5872
+        },
+        {
+          "name": "documentation-and-adrs",
+          "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to ",
+          "category": "00-meta-routing",
+          "size": 4181
+        },
+        {
+          "name": "shipping-and-launch",
+          "description": "Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollb",
+          "category": "00-meta-routing",
+          "size": 3283
+        }
+      ],
+      "skill_count": 8,
+      "summary": "10-observability-ops: Monitoring, logging, alerting, incident response. Keep production healthy. (8 skills, As needed)"
+    },
+    "code-hygiene": {
+      "name": "code-hygiene",
+      "description": "Quality pass on existing code \u2014 review, security, performance, unslop, documentation update.",
+      "frequency": "daily",
+      "triggers": [
+        "review this",
+        "clean up",
+        "code quality pass",
+        "refactor",
+        "hygiene check",
+        "quality gate"
+      ],
+      "skills": [
+        {
+          "name": "name: bundle",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: state-isolation",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: interview-me",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: idea-refine",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: ponytail",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: repo-structure",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: code-review-and-quality",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: opencode-delegate",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: security-and-hardening",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: performance-optimization",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: unslop",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: documentation-and-adrs",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        }
+      ],
+      "skill_count": 12,
+      "summary": "code-hygiene: Quality pass on existing code \u2014 review, security, performance, unslop, documentation update. (12 skills, daily)"
+    },
+    "daily-kickoff": {
+      "name": "daily-kickoff",
+      "description": "Start-of-day session \u2014 sync remote, orient on codebase, load context, review/create task plan.",
+      "frequency": "daily",
+      "triggers": [
+        "start my day",
+        "new session",
+        "what's the status",
+        "morning kickoff",
+        "pick up where I left off",
+        "what's next"
+      ],
+      "skills": [
+        {
+          "name": "name: bundle",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: state-isolation",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: interview-me",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: idea-refine",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: ponytail",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: repo-structure",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: context-engineering",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: planning-and-task-breakdown",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: opencode-delegate",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        }
+      ],
+      "skill_count": 9,
+      "summary": "daily-kickoff: Start-of-day session \u2014 sync remote, orient on codebase, load context, review/create task plan. (9 skills, daily)"
+    },
+    "debug-fix": {
+      "name": "debug-fix",
+      "description": "Investigate a bug \u2014 isolate on branch, reproduce, localize, fix, regression test, clean commit.",
+      "frequency": "2-3x/week",
+      "triggers": [
+        "this is broken",
+        "fix the bug",
+        "why is this failing",
+        "debug this",
+        "error in X",
+        "not working",
+        "investigate"
+      ],
+      "skills": [
+        {
+          "name": "name: bundle",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: state-isolation",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: interview-me",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: idea-refine",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: ponytail",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: debugging-and-error-recovery",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: opencode-delegate",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: test-driven-development",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: doubt-driven-development",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: unslop",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: git-workflow-and-versioning",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        }
+      ],
+      "skill_count": 11,
+      "summary": "debug-fix: Investigate a bug \u2014 isolate on branch, reproduce, localize, fix, regression test, clean commit. (11 skills, 2-3x/week)"
+    },
+    "feature": {
+      "name": "feature",
+      "description": "Full feature lifecycle \u2014 isolate, spec, plan, build incrementally, test, review, clean commit.",
+      "frequency": "2-3x/week",
+      "triggers": [
+        "build this feature",
+        "implement X",
+        "new feature",
+        "build auto",
+        "let's build",
+        "start implementing"
+      ],
+      "skills": [
+        {
+          "name": "name: bundle",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: state-isolation",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: interview-me",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: idea-refine",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: spec-driven-development",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: planning-and-task-breakdown",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: repo-structure",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: ponytail",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: opencode-delegate",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: incremental-implementation",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: context-engineering",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: source-driven-development",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: doubt-driven-development",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: frontend-ui-engineering",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: test-driven-development",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: api-and-interface-design",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: browser-testing-with-devtools",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: debugging-and-error-recovery",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: code-review-and-quality",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: unslop",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: ci-cd-and-automation",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: deprecation-and-migration",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: documentation-and-adrs",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: observability-and-instrumentation",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        },
+        {
+          "name": "name: shipping-and-launch",
+          "description": "(not in index)",
+          "category": "unknown",
+          "size": 0
+        }
+      ],
+      "skill_count": 25,
+      "summary": "feature: Full feature lifecycle \u2014 isolate, spec, plan, build incrementally, test, review, clean commit. (25 skills, 2-3x/week)"
+    }
+  }
+}

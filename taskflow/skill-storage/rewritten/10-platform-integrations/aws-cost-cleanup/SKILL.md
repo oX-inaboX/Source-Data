@@ -1,0 +1,232 @@
+---
+name: aws-cost-cleanup
+description: Automated cleanup of unused AWS resources to reduce costs
+---
+
+# AWS Cost Cleanup
+
+## When to Use This Skill
+
+Use this skill when you need to automatically clean up unused AWS resources to reduce costs and eliminate waste.
+
+## Automated Cleanup Targets
+
+**Storage**
+- Unattached EBS volumes
+- Old EBS snapshots (>90 days)
+- Incomplete multipart S3 uploads
+- Old S3 versions in versioned buckets
+
+**Compute**
+- Stopped EC2 instances (>30 days)
+- Unused AMIs and associated snapshots
+- Unused Elastic IPs
+
+**Networking**
+- Unused Elastic Load Balancers
+- Unused NAT Gateways
+- Orphaned ENIs
+
+## Cost Impact Calculator
+
+```python
+#!/usr/bin/env python3
+# calculate-savings.py
+
+import boto3
+from datetime import datetime, timedelta
+
+ec2 = boto3.client('ec2')
+
+# Calculate EBS volume savings
+volumes = ec2.describe_volumes(
+    Filters=[{'Name': 'status', 'Values': ['available']}]
+)
+
+total_size = sum(v['Size'] for v in volumes['Volumes'])
+monthly_cost = total_size * 0.10  # $0.10/GB-month for gp3
+
+print(f"Unattached EBS Volumes: {len(volumes['Volumes'])}")
+print(f"Total Size: {total_size} GB")
+print(f"Monthly Savings: ${monthly_cost:.2f}")
+
+# Calculate Elastic IP savings
+addresses = ec2.describe_addresses()
+unused = [a for a in addresses['Addresses'] if 'AssociationId' not in a]
+
+eip_cost = len(unused) * 3.65  # $0.005/hour * 730 hours
+print(f"\nUnused Elastic IPs: {len(unused)}")
+print(f"Monthly Savings: ${eip_cost:.2f}")
+
+print(f"\nTotal Monthly Savings: ${monthly_cost + eip_cost:.2f}")
+print(f"Annual Savings: ${(monthly_cost + eip_cost) * 12:.2f}")
+```
+
+## Automated Cleanup Lambda
+
+```python
+import boto3
+from datetime import datetime, timedelta
+
+def lambda_handler(event, context):
+    ec2 = boto3.client('ec2')
+    
+    # Delete unattached volumes older than 7 days
+    volumes = ec2.describe_volumes(
+        Filters=[{'Name': 'status', 'Values': ['available']}]
+    )
+    
+    cutoff = datetime.now() - timedelta(days=7)
+    deleted = 0
+    
+    for vol in volumes['Volumes']:
+        create_time = vol['CreateTime'].replace(tzinfo=None)
+        if create_time < cutoff:
+            try:
+                ec2.delete_volume(VolumeId=vol['VolumeId'])
+                deleted += 1
+                print(f"Deleted volume: {vol['VolumeId']}")
+            except Exception as e:
+                print(f"Error deleting {vol['VolumeId']}: {e}")
+    
+    return {
+        'statusCode': 200,
+        'body': f'Deleted {deleted} volumes'
+    }
+```
+
+## Cleanup Workflow
+
+1. **Discovery Phase** (Read-only)
+   - Run all describe commands
+   - Generate cost impact report
+   - Review with team
+
+2. **Validation Phase**
+   - Verify resources are truly unused
+   - Check for dependencies
+   - Notify resource owners
+
+3. **Execution Phase** (Dry-run first)
+   - Run cleanup scripts with dry-run
+   - Review proposed changes
+   - Execute actual cleanup
+
+4. **Verification Phase**
+   - Confirm deletions
+   - Monitor for issues
+   - Document savings
+
+## Safety Checklist
+
+- [ ] Run in dry-run mode first
+- [ ] Verify resources have no dependencies
+- [ ] Check resource tags for ownership
+- [ ] Notify stakeholders before deletion
+- [ ] Create snapshots of critical data
+- [ ] Test in non-production first
+- [ ] Have rollback plan ready
+- [ ] Document all deletions
+
+## Example Prompts
+
+**Discovery**
+- "Find all unused resources and calculate potential savings"
+- "Generate a cleanup report for my AWS account"
+- "What resources can I safely delete?"
+
+**Execution**
+- "Create a script to cleanup unattached EBS volumes"
+- "Delete all snapshots older than 90 days"
+- "Release unused Elastic IPs"
+
+**Automation**
+- "Set up automated cleanup for old snapshots"
+- "Create a Lambda function for weekly cleanup"
+- "Schedule monthly resource cleanup"
+
+## Integration with AWS Organizations
+
+```bash
+# Run cleanup across multiple accounts
+for account in $(aws organizations list-accounts \
+  --query 'Accounts[*].Id' --output text); do
+  
+  echo "Checking account: $account"
+  aws ec2 describe-volumes \
+    --filters Name=status,Values=available \
+    --profile account-$account
+done
+```
+
+## Monitoring and Alerts
+
+```bash
+# Create CloudWatch alarm for cost anomalies
+aws cloudwatch put-metric-alarm \
+  --alarm-name high-cost-alert \
+  --alarm-description "Alert when daily cost exceeds threshold" \
+  --metric-name EstimatedCharges \
+  --namespace AWS/Billing \
+  --statistic Maximum \
+  --period 86400 \
+  --evaluation-periods 1 \
+  --threshold 100 \
+  --comparison-operator GreaterThanThreshold
+```
+
+## Best Practices
+
+- Schedule cleanup during maintenance windows
+- Always create final snapshots before deletion
+- Use resource tags to identify cleanup candidates
+- Implement approval workflow for production
+- Log all cleanup actions for audit
+- Set up cost anomaly detection
+- Review cleanup results weekly
+
+## Risk Mitigation
+
+**Medium Risk Actions:**
+- Deleting unattached volumes (ensure no planned reattachment)
+- Removing old snapshots (verify no compliance requirements)
+- Releasing Elastic IPs (check DNS records)
+
+**Always:**
+- Maintain 30-day backup retention
+- Use AWS Backup for critical resources
+- Test restore procedures
+- Document cleanup decisions
+
+## Kiro CLI Integration
+
+```bash
+# Analyze and cleanup in one command
+kiro-cli chat "Use aws-cost-cleanup to find and remove unused resources"
+
+# Generate cleanup script
+kiro-cli chat "Create a safe cleanup script for my AWS account"
+
+# Schedule automated cleanup
+kiro-cli chat "Set up weekly automated cleanup using aws-cost-cleanup"
+```
+
+## Additional Resources
+
+- [AWS Resource Cleanup Best Practices](https://aws.amazon.com/blogs/mt/automate-resource-cleanup/)
+- [AWS Systems Manager Automation](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-automation.html)
+- [AWS Config Rules for Compliance](https://docs.aws.amazon.com/config/latest/developerguide/managed-rules-by-aws-config.html)
+
+## Limitations
+
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+
+
+## Verification
+
+> **ANTI-RATIONALIZATION RULE:** Do not output a success flag until the verification step explicitly passes.
+
+- [ ] Task outputs conform exactly to the required specification.
